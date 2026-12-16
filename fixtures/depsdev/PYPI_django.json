@@ -1,0 +1,7 @@
+{
+  "packageKey": { "system": "PYPI", "name": "django" },
+  "versions": [
+    { "versionKey": { "system": "PYPI", "name": "django", "version": "4.2.11" }, "isDefault": false },
+    { "versionKey": { "system": "PYPI", "name": "django", "version": "5.1.4" }, "isDefault": true }
+  ]
+}

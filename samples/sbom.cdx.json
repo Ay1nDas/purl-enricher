@@ -1,0 +1,11 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "components": [
+    { "type": "library", "name": "gin", "version": "v1.9.1", "purl": "pkg:golang/github.com/gin-gonic/gin@v1.9.1" },
+    { "type": "library", "name": "django", "version": "4.2.11", "purl": "pkg:pypi/django@4.2.11" },
+    { "type": "library", "name": "next", "version": "14.2.3", "purl": "pkg:npm/next@14.2.3" },
+    { "type": "library", "name": "openssl", "version": "1.1.1w", "purl": "pkg:deb/debian/openssl@1.1.1w" },
+    { "type": "library", "name": "serde", "version": "1.0.200", "purl": "pkg:cargo/serde@1.0.200" }
+  ]
+}

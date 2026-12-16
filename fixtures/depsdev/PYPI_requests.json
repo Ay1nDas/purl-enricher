@@ -1,0 +1,7 @@
+{
+  "packageKey": { "system": "PYPI", "name": "requests" },
+  "versions": [
+    { "versionKey": { "system": "PYPI", "name": "requests", "version": "2.31.0" }, "isDefault": false },
+    { "versionKey": { "system": "PYPI", "name": "requests", "version": "2.32.3" }, "isDefault": true }
+  ]
+}

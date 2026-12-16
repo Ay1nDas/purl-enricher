@@ -1,0 +1,7 @@
+{
+  "packageKey": { "system": "GO", "name": "github.com/gin-gonic/gin" },
+  "versions": [
+    { "versionKey": { "system": "GO", "name": "github.com/gin-gonic/gin", "version": "v1.9.1" }, "isDefault": false },
+    { "versionKey": { "system": "GO", "name": "github.com/gin-gonic/gin", "version": "v1.10.0" }, "isDefault": true }
+  ]
+}

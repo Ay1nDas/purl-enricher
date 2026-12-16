@@ -1,0 +1,5 @@
+[
+  { "cycle": "15", "releaseDate": "2024-10-21", "eol": false, "latest": "15.1.0" },
+  { "cycle": "14", "releaseDate": "2023-10-26", "eol": "2025-10-26", "latest": "14.2.18" },
+  { "cycle": "13", "releaseDate": "2022-10-25", "eol": "2024-10-26", "latest": "13.5.7" }
+]

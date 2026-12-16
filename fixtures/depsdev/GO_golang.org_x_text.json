@@ -1,0 +1,7 @@
+{
+  "packageKey": { "system": "GO", "name": "golang.org/x/text" },
+  "versions": [
+    { "versionKey": { "system": "GO", "name": "golang.org/x/text", "version": "v0.20.0" }, "isDefault": false },
+    { "versionKey": { "system": "GO", "name": "golang.org/x/text", "version": "v0.21.0" }, "isDefault": true }
+  ]
+}

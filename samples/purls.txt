@@ -1,0 +1,14 @@
+# Sample dependency inventory across Go, PyPI, npm, Debian, OCI, and Cargo
+pkg:golang/github.com/gin-gonic/gin@v1.9.1
+pkg:golang/golang.org/x/text@v0.21.0
+pkg:golang/github.com/spf13/cobra@v1.8.0
+pkg:golang/stdlib@1.22.1
+pkg:golang/k8s.io/client-go@v0.29.0
+pkg:pypi/Django@4.2.11
+pkg:pypi/requests@2.32.3
+pkg:npm/next@14.2.3
+pkg:npm/@babel/core@7.24.0
+pkg:npm/lodash@4.17.21
+pkg:deb/debian/openssl@1.1.1w
+pkg:oci/redis@7.2.4
+pkg:cargo/serde@1.0.200

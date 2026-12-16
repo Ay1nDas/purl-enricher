@@ -1,0 +1,7 @@
+{
+  "packageKey": { "system": "NPM", "name": "@babel/core" },
+  "versions": [
+    { "versionKey": { "system": "NPM", "name": "@babel/core", "version": "7.24.0" }, "isDefault": false },
+    { "versionKey": { "system": "NPM", "name": "@babel/core", "version": "7.26.0" }, "isDefault": true }
+  ]
+}

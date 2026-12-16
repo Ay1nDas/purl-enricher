@@ -1,0 +1,28 @@
+# Compiled binaries and build artifacts
+/purl-enricher
+/cmd/purl-enricher/purl-enricher
+/bin/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go test and coverage outputs
+*.test
+*.out
+coverage.txt
+
+# Editor, IDE, and OS metadata
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs and temporary files
+*.log
+*.tmp

@@ -1,0 +1,7 @@
+{
+  "packageKey": { "system": "NPM", "name": "next" },
+  "versions": [
+    { "versionKey": { "system": "NPM", "name": "next", "version": "14.2.3" }, "isDefault": false },
+    { "versionKey": { "system": "NPM", "name": "next", "version": "15.1.0" }, "isDefault": true }
+  ]
+}
